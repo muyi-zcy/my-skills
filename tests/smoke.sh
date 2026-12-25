@@ -14,6 +14,8 @@ test ! -e "$SKILLS_TARGET_DIR"
 bash scripts/install.sh "$n"
 test -f "$p/SKILL.md"
 bash scripts/install.sh
+test -L "$SKILLS_TARGET_DIR/my-create-skill"
+test -f "$SKILLS_TARGET_DIR/my-create-skill/SKILL.md"
 bash scripts/uninstall.sh --dry-run "$n"
 test -L "$p"
 bash scripts/uninstall.sh "$n"

@@ -6,7 +6,8 @@
 
 ### 技能维护
 
-- [my-skill-manager](skills/my-skill-manager/SKILL.md) 沉淀可复用的方法，创建和审查个人技能，管理本地安装。
+- [my-create-skill](skills/my-create-skill/SKILL.md) 把可复用的工作方法沉淀为个人技能，完成查重、编写、验收和登记。
+- [my-skill-manager](skills/my-skill-manager/SKILL.md) 改进和审查现有个人技能，管理本地安装、同步和归档。
 
 ## 分类规划
 
@@ -19,11 +20,13 @@
 | 数据分析 | 指标口径、数据核对和分析结论 | `my-define-metric`、`my-reconcile-data` |
 | 写作与沟通 | 面向特定读者的文档、说明和沟通稿 | `my-write-decision-record`、`my-draft-project-update` |
 | 工作流自动化 | 可重复执行的跨工具流程和批量处理 | `my-consolidate-reports`、`my-organize-downloads` |
-| 技能维护 | 技能沉淀、审查、安装和归档 | 当前从 `my-skill-manager` 开始 |
+| 技能维护 | 技能沉淀、审查、安装和归档 | 已有 `my-create-skill`、`my-skill-manager` |
 
 一次任务涉及多个领域时，以用户最后要拿到的结果归类。例如，发布前验证归入工程开发，给用户看的发布说明归入写作与沟通。等第一项技能实际创建后再在索引中增加对应分组。
 
 ## 创建和维护技能
+
+安装创建技能后，可在 Codex 输入 `$my-create-skill 把这套发布前验证流程沉淀为个人技能`。
 
 1. 先查技能索引和现有技能的描述，职责相近时更新已有技能。
 2. 新建时从 [模板](templates/SKILL.md) 开始，放在 `skills/my-名称/`，让目录名和 `SKILL.md` 的 `name` 一致。
