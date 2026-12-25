@@ -16,6 +16,9 @@ test -f "$p/SKILL.md"
 bash scripts/install.sh
 test -L "$SKILLS_TARGET_DIR/my-create-skill"
 test -f "$SKILLS_TARGET_DIR/my-create-skill/SKILL.md"
+test -L "$SKILLS_TARGET_DIR/my-git-commit-message"
+test "$(sed -n 's/^name: //p' "$SKILLS_TARGET_DIR/my-git-commit-message/SKILL.md")" = my-git-commit-message
+test -f "$SKILLS_TARGET_DIR/my-git-commit-message/references/angular-format.md"
 bash scripts/uninstall.sh --dry-run "$n"
 test -L "$p"
 bash scripts/uninstall.sh "$n"
