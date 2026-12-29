@@ -10,7 +10,7 @@
 
 ### 工作流自动化
 
-- [my-cad-to-png](skills/my-cad-to-png/SKILL.md) 将本地 DWG 或 DXF 渲染为 PNG，支持指定布局和输出宽度。
+- [my-cad-to-png](skills/my-cad-to-png/SKILL.md) 将本地 DWG 或 DXF 渲染为 PNG，支持指定布局、自定义宽度或选择 2,000 至 40,000 像素的五档尺寸，适合预览、分享和放大查看标注。
 
 ### 技能维护
 
