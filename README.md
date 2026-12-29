@@ -8,6 +8,10 @@
 
 - [my-git-commit-message](skills/my-git-commit-message/SKILL.md) 默认根据 Git 本地改动生成中文 Angular 风格的提交信息，也支持按暂存区或用户提供的说明起草。
 
+### 工作流自动化
+
+- [my-cad-to-png](skills/my-cad-to-png/SKILL.md) 将本地 DWG 或 DXF 渲染为 PNG，支持指定布局和输出宽度。
+
 ### 技能维护
 
 - [my-create-skill](skills/my-create-skill/SKILL.md) 把可复用的工作方法沉淀为个人技能，完成查重、编写、验收和登记。
